@@ -2,8 +2,6 @@
 
 Deepsea is a free and open source VST3 programmable software synthesizer dedicated to Trance and Ambient sounds.
 
- ..::DeepSea is built around::..    
-
   - three morphing oscillators, a sub oscillator and a noise source;
   - built-in effects : chorus, D-menssion,  flanger, delay and reverb;
   - an arpeggiator with 18 motifs and a programmable 16-step sequencer;
@@ -11,7 +9,6 @@ Deepsea is a free and open source VST3 programmable software synthesizer dedicat
  
  ..::Special features::..         
   - S-Saw Mode
-
-  - Zoom function via double-click
-  - Cutoff and resonance can be assigned to the modulation wheel or to a knob on your MIDI controller.    
-  - Randomize function (experimental)
+  - Zoom function via double-click.
+  - Cutoff and resonance can be assigned to the modulation wheel.
+  - Randomize function (experimental).
